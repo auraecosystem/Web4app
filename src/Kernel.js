@@ -6,7 +6,6 @@ import { createRoot } from "https://esm.unpkg.com/react-dom@18.3.1/client";
  * Web4 Micro Kernel
  * =========================
  */
-
 const routes = {};
 const listeners = new Set();
 let currentRoute = location.hash || "#/";
